@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skibidi Sigmas EU</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+<style>
+
+body {
+    background: #0a0a0a;
+    color: white;
+    font-family: 'Arial', sans-serif;
+}
+
+.navbar {
+    background: #050505;
+}
+
+.navbar a {
+    transition: 0.2s;
+}
+
+.navbar a:hover {
+    color: #ff0000;
+}
+
+/* HERO WITH BACKGROUND IMAGE */
+.hero {
+    background: url('https://i.ibb.co/HfGKcnh7/file-000000005d3c722f9262b40ce527f076.png') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+/* DARK OVERLAY FOR READABILITY */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.65);
+}
+
+.hero h1, .hero p, .hero a {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 2px 2px 8px #000;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    color: #fff;
+    margin-top: 10px;
+    text-shadow: 1px 1px 6px #000;
+}
+
+.red-btn {
+    background-color: #ff0000;
+    padding: 1rem 2rem;
+    font-size: 1.25rem;
+    font-weight: bold;
+    border-radius: 0.5rem;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.red-btn:hover {
+    background-color: #e60000;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    color: #ff0000;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 2rem;
+    border-radius: 1rem;
+    transition: 0.3s;
+    border: 1px solid #660000;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    border-color: #ff0000;
+}
+
+ul.rules li {
+    margin-bottom: 0.8rem;
+    font-size: 1.1rem;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar p-4 fixed w-full top-0 z-50 flex justify-between items-center">
+<h1 class="text-2xl font-bold text-red-600">Skibidi Sigmas EU</h1>
+<div class="space-x-6">
+<a href="#features">Features</a>
+<a href="#rules">Rules</a>
+<a href="#staff">Staff</a>
+<a href="#faq">FAQ</a>
+<a href="#join" class="red-btn">Join Now</a>
+</div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+<h1>Blue Lock Legacy Community</h1>
+<p>Gaming & Anime Hub</p>
+<a href="https://discord.gg/CTrEAtQhSJ" class="red-btn">Join the Fun!</a>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="py-20 container mx-auto text-center">
+<h2 class="section-title">Server Features</h2>
+
+<div class="grid md:grid-cols-3 gap-6">
+<div class="card">
+<img src="https://img.icons8.com/ios-filled/50/ff0000/controller.png" class="mx-auto mb-4">
+<h3 class="text-xl mb-2 font-bold text-red-500">Gaming Events</h3>
+<p>Tournaments & Game Nights</p>
+</div>
+
+<div class="card">
+<img src="https://img.icons8.com/ios-filled/50/ff0000/anime.png" class="mx-auto mb-4">
+<h3 class="text-xl mb-2 font-bold text-red-500">Anime Chats</h3>
+<p>Discussion & Watch Parties</p>
+</div>
+
+<div class="card">
+<img src="https://img.icons8.com/ios-filled/50/ff0000/shield.png" class="mx-auto mb-4">
+<h3 class="text-xl mb-2 font-bold text-red-500">24/7 Moderation</h3>
+<p>Active & Friendly Staff</p>
+</div>
+</div>
+</section>
+
+<!-- RULES -->
+<section id="rules" class="bg-black py-20">
+<h2 class="section-title">Server Rules</h2>
+
+<ul class="rules max-w-2xl mx-auto text-left">
+<li>✔ No harassment – be respectful to everyone</li>
+<li>✔ No spamming – text, emojis, or voice chat</li>
+<li>✔ No sensitive topics or illegal content</li>
+<li>✔ Swearing is allowed but not targeted insults</li>
+<li>✔ Follow EU ranking system</li>
+</ul>
+</section>
+
+<!-- STAFF -->
+<section id="staff" class="py-20 container mx-auto text-center">
+<h2 class="section-title">Meet the Staff</h2>
+
+<div class="grid md:grid-cols-3 gap-6">
+<div class="card">
+<img src="https://i.ibb.co/RGHsX7KV/Screenshot-20260120-162736-com-hihonor-photos-Single-Photo-Activity.jpg" width="150">
+<h3 class="text-xl font-bold">SigmaBoss cod</h3>
+<p>Owner</p>
+</div>
+
+<div class="card">
+<img src="https://i.ibb.co/sJsxSk41/0aec0d4fe7896f90df08e253f86ed056.jpg" width="150">
+<h3 class="text-xl font-bold">Y</h3>
+<p>Moderator</p>
+</div>
+
+<div class="card">
+<img src="https://i.ibb.co/Xxgxdmj3/IMG-5119.jpg" width="150">
+<h3 class="text-xl font-bold">Leo</h3>
+<p>Moderator</p>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-20 container mx-auto max-w-4xl" x-data="{open: null}">
+<h2 class="section-title">Frequently Asked Questions</h2>
+
+<div class="space-y-4">
+<div class="card">
+<button class="w-full text-left font-bold" @click="open = open === 1 ? null : 1">
+What is Skibidi Sigmas EU?
+</button>
+<p x-show="open === 1" class="mt-2 text-gray-300">
+A community for gamers and anime lovers!
+</p>
+</div>
+
+<div class="card">
+<button class="w-full text-left font-bold" @click="open = open === 2 ? null : 2">
+How do I join the server?
+</button>
+<p x-show="open === 2" class="mt-2 text-gray-300">
+Click any Join button on this page!
+</p>
+</div>
+</div>
+</section>
+
+<!-- JOIN -->
+<section id="join" class="py-20 text-center">
+<h2 class="section-title">Ready to Join?</h2>
+<p class="mb-6">Click below to become part of our amazing community</p>
+<a href="https://discord.gg/CTrEAtQhSJ" class="red-btn">Join Discord Server</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black p-6 text-center text-gray-500">
+<p>© 2026 Skibidi Sigmas EU – All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
